@@ -1,0 +1,1 @@
+The CALM package is a collection of plugins developed at the [**C**rick **A**dvanced **L**ight **M**icroscopy Facility](https://www.crick.ac.uk/research/platforms-and-facilities/light-microscopy) at the Francis Crick Institute.
