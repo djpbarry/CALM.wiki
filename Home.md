@@ -1,1 +1,2 @@
-The CALM package is a collection of plugins developed at the [**C**rick **A**dvanced **L**ight **M**icroscopy Facility](https://www.crick.ac.uk/research/platforms-and-facilities/light-microscopy) at the Francis Crick Institute.
+The CALM package is a collection of plugins developed at the [**C**rick **A**dvanced **L**ight **M**icroscopy Facility](https://www.crick.ac.uk/research/platforms-and-facilities/light-microscopy) at the Francis Crick Institute. It consists of a variety of plugins designed for applications from quantifying subcellular foci to the analysis of Bleaching-Assisted Localisation Microscopy (BALM) data sets. A full list of functions is presented below.
+***
