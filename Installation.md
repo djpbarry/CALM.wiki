@@ -1,0 +1,3 @@
+The easiest way to get the latest version of CALM is from within Fiji. Run the Fiji updater by following the instructions [here](http://fiji.sc/How_to_follow_a_3rd_party_update_site) and look for "CALM" under the list of update sites. Updating Fiji in this manner will ensure that you always have the latest available version of CALM.
+
+CALM may also be installed by downloading the [latest release](https://github.com/djpbarry/CALM/releases), unpacking the CALM_v#.###.zip archive, copying all the jar files to the ImageJ/FIJI plugins folder (_.\ImageJ\plugins_) and restarting ImageJ/FIJI. The sub-menu _CALM_ should then be visible under the _Plugins_ menu.
