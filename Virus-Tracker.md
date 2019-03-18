@@ -13,9 +13,9 @@ Upon selecting _CALM > Tracking > Virus Tracker_ from FIJI's _Plugins_ menu, the
 These parameters influence the detection of virus particles in individual frames. Clicking the preview button will illustrate what particles have been detected in the current frame using the current settings.
 
 * Detection Mode: Particles may be detected in one of three ways:
-** Points - local maxima detection
-** Blobs - blob detection using a Laplacian of Gaussian filter
-** PSF - 2D Gaussian detector
+1. Points - local maxima detection
+1. Blobs - blob detection using a Laplacian of Gaussian filter
+1. PSF - 2D Gaussian detector
 * Spatial Resolution: the side length of one pixel in the images to be analysed.
 * C1/C2 minimum Peak Size: the minimum intensity a particle must exhibit to be detected, expressed as a percentile. For example, if this value is set to 0.99, then a particle must be brighter than 99% of all the pixels in the image to be detected.
 * Blob size: the approximate diameter of particles to be detected when using point or blob detection mode.
@@ -30,8 +30,8 @@ These parameters influence the detection of virus particles in individual frames
 These parameters influence the linking of detected particles into trajectories.
 
 * Tracking model:
-** Random: no assumptions are made about particle motion.
-** Linear: it assumed that particle motion is approximately processive and linear.
+1. Random: no assumptions are made about particle motion.
+1. Linear: it assumed that particle motion is approximately processive and linear.
 * Frames per second: the frame rate of the input sequence.
 * Minimum trajectory length: the minimum length of time a trajectory must exist to be output in the results.
 * Minimum trajectory distance: the minimum distance a trajectory must traverse to be output in the results.
